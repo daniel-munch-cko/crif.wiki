@@ -43,7 +43,7 @@ The swagger spec can be found [here](https://github.com/daniel-munch-cko/crif/bl
 2. To run the service execute the following command in command line (_Shell_ or _Powershell_)
 
 ```shell
- docker run --rm -e ASPNETCORE_URLS=http://*:5000 -e ASPNETCORE_ENVIRONMENT=Development -e CRIF_CrifService:Url=<url> -e CRIF_CrifService:Username=<user_name> -e CRIF_CrifService:Password=<password> -it -p 5000:5000 vladimiraleksandrovcko/crif-rest:17-Apr-2018-b
+ docker run --rm -e ASPNETCORE_URLS=http://*:5000 -e ASPNETCORE_ENVIRONMENT=Development -e CRIF_CrifService:Url=<url> -e CRIF_CrifService:Username=<user_name> -e CRIF_CrifService:Password=<password> -it -p 5000:5000 vladimiraleksandrovcko/crif-rest:15-May-2018-b
 ```
 3. Do not close the command line window while the service is running.
 
